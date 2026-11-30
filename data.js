@@ -5,35 +5,47 @@ const CONFIG_SEMANAL = {
     firmaPublicaciones: "Pierina Vega | Agente Inmobiliario | MVCS / PN - 13557",
     whatsappPublicaciones: "WhatsApp: https://wa.me/51999214678",
     whatsappDestino: "",
-    titulo: "Calendario Noviembre 2026",
-    rangoFechas: "Semana del martes 24 al sábado 28 de noviembre",
+    titulo: "Calendario Diciembre 2026",
+    rangoFechas: "Semana del martes 1 al sábado 5 de diciembre",
     publicaciones: [
         {
             tipo: "imagen",
-            diaSemana: "Martes 24 de noviembre",
-            imagenes: ["img/24.jpg"],
-            copy: `🏡📋 ¿Tu propiedad está lista para venderse? ¿Y su documentación?
+            diaSemana: "Martes 1 de diciembre",
+            imagenes: ["img/1.jpg"],
+            copy: `🏡🔑 ¿Heredaste una propiedad y estás pensando en venderla?
 
-🔎 Antes de publicarla, es importante verificar algunos detalles:
+📋 Antes de iniciar la venta, es importante revisar algunos detalles:
 
-✅ ¿Las ampliaciones están declaradas?
-✅ ¿La distribución coincide con los documentos?
-✅ ¿Existen cargas o gravámenes?
+✅ ¿La sucesión está correctamente inscrita?
+✅ ¿Quiénes figuran como propietarios?
+✅ ¿Qué acuerdos deben formalizarse entre los herederos?
 
-⚠️ Estos aspectos pueden influir en el proceso de venta y en el financiamiento del comprador.`
+🤝 Una buena coordinación y documentación en orden pueden evitar retrasos y complicaciones durante la venta.`
         },
 
         {
             tipo: "video",
-            diaSemana: "Jueves 26 de noviembre",
-            imagenes: ["img/26.jpg"],
+            diaSemana: "Jueves 3 de diciembre",
+            imagenes: ["img/3.jpg"],
+            copy: `🏡 ¡TU PROPIEDAD MERECE LA MEJOR VENTA!
+
+Con una estrategia efectiva, promoción profesional y una negociación especializada, te ayudo a conseguir el mejor precio posible.
+
+🔑 Tú decides vender, yo me encargo del resto.
+
+📲 ¡Contáctame y hagamos realidad tu venta!`
+        },
+
+        {
+            tipo: "video",
+            diaSemana: "Viernes 4 de diciembre",
+            imagenes: ["img/4.jpg"],
             copy: `🏡 ¡DEPARTAMENTO EN VENTA EN BARRANCO!
 
-📍 Límite con Miraflores, frente al parque Torres Paz.
+📍 Frente al parque Torres Paz, límite con Miraflores.
 
-💰 S/ 620,000 | 106 m²
+💰 S/ 620,000 | 📐 106 m²
 
-✨ Características:
 ✅ 3 dormitorios y 2 baños.
 ✅ Amplia sala-comedor.
 ✅ Cocina independiente.
@@ -42,37 +54,25 @@ const CONFIG_SEMANAL = {
 ✅ Segundo piso con ascensor.
 ✅ 23 años de antigüedad.
 
-🌳 Cerca de avenidas principales, restaurantes y la Costa Verde.
+🌳 Excelente ubicación, cerca de restaurantes, avenidas principales y la Costa Verde.
 
-📲 ¡Agenda tu visita!`
-        },
-
-        {
-            tipo: "video",
-            diaSemana: "Viernes 27 de noviembre",
-            imagenes: ["img/27.jpg"],
-            copy: `🏡✨ Una buena venta también se construye con responsabilidad.
-
-🤝 Cada propietario deposita su confianza en mí para gestionar un bien importante, y eso merece compromiso, comunicación y seguimiento constante.
-
-🔑 Me involucro en cada etapa porque sé que detrás de una propiedad hay esfuerzo, sueños, expectativas y nuevos proyectos.
-
-💛 Para mí, ser asesora inmobiliaria no es solo vender propiedades, sino acompañar a las personas con profesionalismo, honestidad y dedicación.`
+📲 ¡Contáctanos y agenda tu visita!`
         },
 
         {
             tipo: "imagen",
-            diaSemana: "Sábado 28 de noviembre",
-            imagenes: ["img/28.jpg"],
-            copy: `🏡 ¿Tu depa tiene buena señal de celular?
+            diaSemana: "Sábado 5 de diciembre",
+            imagenes: ["img/5.jpg"],
+            copy: `🏡 ¿COMPRAS TU PRIMERA VIVIENDA?
 
-📱 Antes de comprar una propiedad, comprueba la cobertura móvil y la velocidad del internet en cada ambiente.
+Antes de decidir, recuerda:
 
-📶 Las paredes, la ubicación y la infraestructura del edificio pueden afectar la conexión.
+🔹 Define tu presupuesto.
+🔹 Evalúa la ubicación.
+🔹 Verifica la documentación.
+🔹 Compara opciones de financiamiento.
 
-💡 Tip: haz una videollamada desde los dormitorios y la sala durante tu visita.
-
-✨ ¡Un detalle que pocos revisan, pero que influye en tu comodidad diaria!`
+🔑 ¡Compra con seguridad y asesoría profesional!`
         }
     ]
 };
