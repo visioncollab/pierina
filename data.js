@@ -6,73 +6,64 @@ const CONFIG_SEMANAL = {
     whatsappPublicaciones: "WhatsApp: https://wa.me/51999214678",
     whatsappDestino: "",
     titulo: "Calendario Diciembre 2026",
-    rangoFechas: "Semana del martes 1 al sábado 5 de diciembre",
+    rangoFechas: "Semana del martes 8 al sábado 12 de diciembre",
     publicaciones: [
         {
             tipo: "imagen",
-            diaSemana: "Martes 1 de diciembre",
-            imagenes: ["img/1.jpg"],
-            copy: `🏡🔑 ¿Heredaste una propiedad y estás pensando en venderla?
-
-📋 Antes de iniciar la venta, es importante revisar algunos detalles:
-
-✅ ¿La sucesión está correctamente inscrita?
-✅ ¿Quiénes figuran como propietarios?
-✅ ¿Qué acuerdos deben formalizarse entre los herederos?
-
-🤝 Una buena coordinación y documentación en orden pueden evitar retrasos y complicaciones durante la venta.`
+            diaSemana: "Martes 8 de diciembre",
+            imagenes: ["img/8.jpg"],
+            copy: `🌹🙏 Hoy celebramos la pureza, la fe y el amor de la Virgen María. Que su luz ilumine siempre nuestro camino. ✨`
         },
 
         {
             tipo: "video",
-            diaSemana: "Jueves 3 de diciembre",
-            imagenes: ["img/3.jpg"],
-            copy: `🏡 ¡TU PROPIEDAD MERECE LA MEJOR VENTA!
+            diaSemana: "Jueves 10 de diciembre",
+            imagenes: ["img/10.jpg"],
+            copy: `🏗️ TERRENO EN VENTA | LÍMITE BARRANCO – CHORRILLOS
 
-Con una estrategia efectiva, promoción profesional y una negociación especializada, te ayudo a conseguir el mejor precio posible.
+Una ubicación estratégica para hacer realidad tu próximo proyecto inmobiliario. Ideal para desarrollos residenciales o comerciales en una zona con potencial de valorización.
 
-🔑 Tú decides vender, yo me encargo del resto.
+✅ Documentación saneada e independizada.
+✅ Listo para transferencia inmediata.
 
-📲 ¡Contáctame y hagamos realidad tu venta!`
+💰 Precio de venta: USD 463,500`
         },
 
         {
             tipo: "video",
-            diaSemana: "Viernes 4 de diciembre",
-            imagenes: ["img/4.jpg"],
-            copy: `🏡 ¡DEPARTAMENTO EN VENTA EN BARRANCO!
+            diaSemana: "Viernes 11 de diciembre",
+            imagenes: ["img/11.jpg"],
+            copy: `🏡✨ ¿ESTÁS PENSANDO EN VENDER TU PROPIEDAD EN EL 2027?
 
-📍 Frente al parque Torres Paz, límite con Miraflores.
+📅 Diciembre es un buen momento para preparar tu inmueble y definir una estrategia de venta para el próximo año.
 
-💰 S/ 620,000 | 📐 106 m²
+🔑 Antes de iniciar el proceso, considera:
 
-✅ 3 dormitorios y 2 baños.
-✅ Amplia sala-comedor.
-✅ Cocina independiente.
-✅ Lavandería y área de servicio.
-✅ 1 estacionamiento.
-✅ Segundo piso con ascensor.
-✅ 23 años de antigüedad.
+✅ Verificar la documentación del inmueble.
+✅ Evaluar su estado de conservación.
+✅ Determinar un precio acorde al mercado.
+✅ Definir una estrategia de comercialización.
 
-🌳 Excelente ubicación, cerca de restaurantes, avenidas principales y la Costa Verde.
-
-📲 ¡Contáctanos y agenda tu visita!`
+🤝 Una buena planificación es el primer paso hacia una venta exitosa.`
         },
 
         {
             tipo: "imagen",
-            diaSemana: "Sábado 5 de diciembre",
-            imagenes: ["img/5.jpg"],
-            copy: `🏡 ¿COMPRAS TU PRIMERA VIVIENDA?
+            diaSemana: "Sábado 12 de diciembre",
+            imagenes: ["img/12.jpg"],
+            copy: `🏡 ¿QUÉ ES EL TRACTO SUCESIVO?
 
-Antes de decidir, recuerda:
+Es el principio registral que garantiza la continuidad de las transferencias de propiedad de un inmueble.
 
-🔹 Define tu presupuesto.
-🔹 Evalúa la ubicación.
-🔹 Verifica la documentación.
-🔹 Compara opciones de financiamiento.
+Esto significa que, para inscribir una compraventa, quien vende debe figurar previamente como propietario en los Registros Públicos.
 
-🔑 ¡Compra con seguridad y asesoría profesional!`
+🔎 ¿Por qué es importante?
+
+✅ Permite verificar el historial de propietarios.
+✅ Brinda mayor seguridad jurídica.
+✅ Ayuda a prevenir inconvenientes durante la compraventa.
+
+🤝 Conocer estos términos te permite tomar decisiones inmobiliarias más seguras e informadas.`
         }
     ]
 };
