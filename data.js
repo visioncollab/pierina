@@ -6,64 +6,61 @@ const CONFIG_SEMANAL = {
     whatsappPublicaciones: "WhatsApp: https://wa.me/51999214678",
     whatsappDestino: "",
     titulo: "Calendario Diciembre 2026",
-    rangoFechas: "Semana del martes 8 al sábado 12 de diciembre",
+    rangoFechas: "Semana del martes 15 al sábado 19 de diciembre",
     publicaciones: [
         {
             tipo: "imagen",
-            diaSemana: "Martes 8 de diciembre",
-            imagenes: ["img/8.jpg"],
-            copy: `🌹🙏 Hoy celebramos la pureza, la fe y el amor de la Virgen María. Que su luz ilumine siempre nuestro camino. ✨`
+            diaSemana: "Martes 15 de diciembre",
+            imagenes: ["img/15.jpg"],
+            copy: `🏡 ¿Tu propiedad recibe visitas, pero ninguna oferta?
+
+Es momento de revisar tu estrategia comercial: el precio, la presentación del inmueble, las dudas de los interesados y el seguimiento después de cada visita.
+
+🔍 Cada visita aporta información valiosa para identificar qué está frenando la venta.
+
+Vender también significa saber escuchar al mercado.
+
+🤝 ¿Tu propiedad está en venta? Conversemos.`
         },
 
         {
             tipo: "video",
-            diaSemana: "Jueves 10 de diciembre",
-            imagenes: ["img/10.jpg"],
-            copy: `🏗️ TERRENO EN VENTA | LÍMITE BARRANCO – CHORRILLOS
+            diaSemana: "Jueves 17 de diciembre",
+            imagenes: ["img/17.jpg"],
+            copy: `🏗️ TERRENO EN VENTA | ENTRE BARRANCO Y CHORRILLOS
 
-Una ubicación estratégica para hacer realidad tu próximo proyecto inmobiliario. Ideal para desarrollos residenciales o comerciales en una zona con potencial de valorización.
+Una excelente oportunidad para desarrollar tu próximo proyecto residencial o comercial, en una ubicación estratégica con potencial de valorización.
 
 ✅ Documentación saneada e independizada.
-✅ Listo para transferencia inmediata.
+✅ Disponibilidad para transferencia inmediata.
 
-💰 Precio de venta: USD 463,500`
+💰 Precio de venta: US$ 463,500`
         },
 
         {
             tipo: "video",
-            diaSemana: "Viernes 11 de diciembre",
-            imagenes: ["img/11.jpg"],
-            copy: `🏡✨ ¿ESTÁS PENSANDO EN VENDER TU PROPIEDAD EN EL 2027?
+            diaSemana: "Viernes 18 de diciembre",
+            imagenes: ["img/18.jpg"],
+            copy: `🏡 ¿Vas a mostrar tu propiedad? Prepara también el recorrido.
 
-📅 Diciembre es un buen momento para preparar tu inmueble y definir una estrategia de venta para el próximo año.
+Una visita bien organizada puede marcar la diferencia.
 
-🔑 Antes de iniciar el proceso, considera:
+✨ Mantén los ambientes despejados, aprovecha la iluminación natural y facilita el acceso a todos los espacios.
 
-✅ Verificar la documentación del inmueble.
-✅ Evaluar su estado de conservación.
-✅ Determinar un precio acorde al mercado.
-✅ Definir una estrategia de comercialización.
+Ten a mano la información del inmueble y responde las consultas con claridad y transparencia.
 
-🤝 Una buena planificación es el primer paso hacia una venta exitosa.`
+🔑 Una buena presentación genera interés y transmite confianza.`
         },
 
         {
             tipo: "imagen",
-            diaSemana: "Sábado 12 de diciembre",
-            imagenes: ["img/12.jpg"],
-            copy: `🏡 ¿QUÉ ES EL TRACTO SUCESIVO?
+            diaSemana: "Sábado 19 de diciembre",
+            imagenes: ["img/19.jpg"],
+            copy: `📖 Diccionario inmobiliario: Obsolescencia inmobiliaria
 
-Es el principio registral que garantiza la continuidad de las transferencias de propiedad de un inmueble.
+Es la pérdida de valor de una propiedad debido a su antigüedad, deterioro, distribución poco funcional o falta de modernización.
 
-Esto significa que, para inscribir una compraventa, quien vende debe figurar previamente como propietario en los Registros Públicos.
-
-🔎 ¿Por qué es importante?
-
-✅ Permite verificar el historial de propietarios.
-✅ Brinda mayor seguridad jurídica.
-✅ Ayuda a prevenir inconvenientes durante la compraventa.
-
-🤝 Conocer estos términos te permite tomar decisiones inmobiliarias más seguras e informadas.`
+🏡 Mantener un inmueble actualizado y en buenas condiciones ayuda a conservar su valor y competitividad en el mercado.`
         }
     ]
 };
